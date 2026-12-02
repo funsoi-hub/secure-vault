@@ -1,6 +1,6 @@
 fastapi==0.165.0
 starlette==1.10.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 SQLAlchemy==2.1.9
 psycopg[binary]==3.3.9
 Jinja2==3.1.6
