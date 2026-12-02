@@ -1,10 +1,10 @@
 # syntax=docker/dockerfile:1
-FROM python:3.13-slim AS build
+FROM python:3.15-slim AS build
 WORKDIR /build
 COPY requirements.txt .
 RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 
-FROM python:3.13-slim
+FROM python:3.15-slim
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 VAULT_ENV=production DATABASE_URL=sqlite:////data/vault.db
 # Pick up OS security fixes released since the base image was built, then remove pip:
 # the app doesn't install anything at runtime, and pip's bundled libraries (urllib3,
