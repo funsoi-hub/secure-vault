@@ -6,6 +6,6 @@ psycopg[binary]==3.3.9
 Jinja2==3.1.6
 python-multipart==0.0.34
 argon2-cffi==25.1.0
-pyotp==2.12.1
+pyotp==2.12.4
 cryptography==50.0.2
 segno==1.6.6
